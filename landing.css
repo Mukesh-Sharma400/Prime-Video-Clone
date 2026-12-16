@@ -1,0 +1,113 @@
+h1,
+h2 {
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  font-weight: 400;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+main p {
+  font-size: clamp(1.05rem, 2vw, 1.3rem);
+}
+.light {
+  color: #111;
+  background-color: white;
+}
+
+/* Text beside a wide picture that is black on the text's side */
+.promo {
+  background-color: black;
+}
+.promo div {
+  display: grid;
+  gap: 1.25rem;
+  justify-items: start;
+  padding: 1.75rem var(--side) 3rem;
+}
+.promo > img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: right;
+}
+.promo.picture-left > img {
+  object-position: left;
+}
+
+.channels {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+  padding: 3rem var(--side);
+}
+.channels p {
+  margin-top: 1rem;
+}
+.channels ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr));
+  gap: 0.5rem;
+}
+
+.benefits {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr));
+  gap: 2.5rem;
+  padding: 3rem var(--side);
+  text-align: center;
+}
+.benefits img {
+  width: min(15rem, 70%);
+  margin: 0 auto 1rem;
+}
+.benefits h2 {
+  margin-bottom: 0.75rem;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.languages {
+  padding: 3rem var(--side);
+}
+.languages ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(6.25rem, 1fr));
+  gap: 0.6rem;
+  margin-top: 1.5rem;
+}
+.languages img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+@media (min-width: 800px) {
+  .promo {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    align-items: center;
+    min-height: 30rem;
+  }
+  .promo > img {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    height: 100%;
+    aspect-ratio: auto;
+  }
+  .promo div {
+    width: 45%;
+    padding-block: 3rem;
+  }
+  .promo.picture-left {
+    justify-content: flex-end;
+  }
+  .channels {
+    grid-template-columns: 2fr 3fr;
+    gap: 3rem;
+  }
+  .channels ul {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .languages ul {
+    grid-template-columns: repeat(10, 1fr);
+  }
+}

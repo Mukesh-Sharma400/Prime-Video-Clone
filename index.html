@@ -2,208 +2,133 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="style.css" />
-    <link rel="icon" href="assets/prime video fevicon.png" />
+    <title>Prime Video Clone – Unofficial demo</title>
+    <meta name="description" content="An unofficial Prime Video clone built with HTML, CSS and JavaScript for practice." />
+    <link rel="icon" href="assets/favicon.png" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="http://fonts.googleapis.com/css?family=Lato:400,700"
       rel="stylesheet"
-      type="text/css"
+      href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;display=swap"
     />
-    <title>Welcome to Prime Video</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="landing.css" />
   </head>
   <body>
-    <section class="navbar">
-      <div>
-        <a href="#"
-          ><img src="assets/prime video logo.svg" alt="Prime Video"
-        /></a>
-      </div>
-      <div id="rightside">
-        <div class="dropdown">
-          <button onclick="myFunction()" class="dropbtn">
-            EN ▾
-            <i class="fa fa-caret-down"></i>
-          </button>
-          <div class="dropdown-content" id="myDropdown">
-            <div class="row">
-              <div class="column">
-                <a href="#">Bahasa Indonesia</a>
-                <a href="#">Bahasa Melayu</a>
-                <a href="#">Dansk</a>
-                <a href="#">Deutsch</a>
-                <a href="#">English</a>
-                <a href="#">Español</a>
-                <a href="#">Français</a>
-                <a href="#">Italiano</a>
-                <a href="#">Magyar</a>
-                <a href="#">Nederlands</a>
-                <a href="#">Norsk</a>
-              </div>
-              <div class="column">
-                <a href="#">Polski</a>
-                <a href="#">Português (Brasil)</a>
-                <a href="#">Português (Portugal)</a>
-                <a href="#">Română</a>
-                <a href="#">Suomi</a>
-                <a href="#">Svenska</a>
-                <a href="#">Türkçe</a>
-                <a href="#">Wikang Filipino</a>
-                <a href="#">Čeština</a>
-                <a href="#">Ελληνικά</a>
-                <a href="#">Русский</a>
-              </div>
-              <div class="column">
-                <a href="#">עברית</a>
-                <a href="#">العربية</a>
-                <a href="#">हिन्दी</a>
-                <a href="#">தமிழ்</a>
-                <a href="#">తెలుగు</a>
-                <a href="#">ไทย</a>
-                <a href="#">日本語</a>
-                <a href="#">简体中文</a>
-                <a href="#">繁體中文</a>
-                <a href="#">한국어</a>
-              </div>
-            </div>
-          </div>
-        </div>
-        <a href="signin.html">Sign In</a>
-      </div>
-    </section>
-    <section class="space"></section>
-    <section class="card1">
-      <div>
-        <h1>Welcome to Prime Video</h1>
-        <p>
-          Join Prime to watch the latest movies, TV shows and
-          <br />award-winning Amazon Originals
-        </p>
-        <a href="#">Sign in to join Prime</a>
-      </div>
-    </section>
-    <section class="card50">
-      <div>
-        <h1>Your favorite channels all <br />in one place</h1>
-        <p>
-          With Prime Video Channels, find shows and <br />movies from your
-          favorite channels all in one <br />place. Enjoy with an add-on
-          subscription to <br />Channels of your choice
-        </p>
-      </div>
-      <div class="card50cards">
+    <p class="demo-note">
+      Unofficial practice project. This is not Prime Video or Amazon and is not
+      connected to them.
+    </p>
+    <header class="topbar">
+      <img src="assets/logo.svg" width="473" height="146" alt="Prime Video Clone" />
+      <a class="button" href="signin.html">Sign In</a>
+    </header>
+
+    <main>
+      <section class="promo ">
+        <img src="assets/welcome.jpg" width="1440" height="675" alt="" />
         <div>
-          <a href="#"><img src="assets/card50.1.jpg" alt="Lionsgate Play" /></a>
+          <h1>Welcome to Prime Video</h1>
+          <p>Watch the latest movies, TV shows and award-winning Amazon Originals. This demo is free and needs no account.</p>
+          <a class="button" href="signin.html">Open the demo</a>
+        </div>
+      </section>
+
+      <section class="channels light">
+        <div>
+          <h2>Your favorite channels all in one place</h2>
+          <p>
+            With Prime Video Channels, find shows and movies from your favorite
+            channels all in one place.
+          </p>
+        </div>
+        <ul>
+          <li><img src="assets/channels/lionsgate-play.jpg" width="426" height="294" alt="Lionsgate Play" loading="lazy" /></li>
+          <li><img src="assets/channels/discovery-plus.jpg" width="426" height="294" alt="Discovery+" loading="lazy" /></li>
+          <li><img src="assets/channels/eros-now.jpg" width="426" height="294" alt="Eros Now" loading="lazy" /></li>
+          <li><img src="assets/channels/hoichoi.jpg" width="426" height="294" alt="hoichoi" loading="lazy" /></li>
+          <li><img src="assets/channels/docubay.jpg" width="426" height="294" alt="DocuBay" loading="lazy" /></li>
+          <li><img src="assets/channels/shortstv.jpg" width="426" height="294" alt="ShortsTV" loading="lazy" /></li>
+          <li><img src="assets/channels/mubi.jpg" width="426" height="294" alt="MUBI" loading="lazy" /></li>
+          <li><img src="assets/channels/manorama-max.jpg" width="426" height="294" alt="Manorama Max" loading="lazy" /></li>
+        </ul>
+      </section>
+
+      <section class="promo ">
+        <img src="assets/benefits.jpg" width="1440" height="675" alt="" loading="lazy" />
+        <div>
+          <h2>One membership, many benefits</h2>
+          <p>A Prime membership also includes music, fast delivery on eligible items, exclusive access to deals and more.</p>
+          <a class="button" href="signin.html">Get Started</a>
+        </div>
+      </section>
+
+      <section class="promo picture-left">
+        <img src="assets/fire-tv.jpg" width="1440" height="675" alt="" loading="lazy" />
+        <div>
+          <h2>Even better with Fire TV Stick</h2>
+          <p>The biggest movies and TV shows are always better on a big screen. Plug in a Fire TV Stick, press the voice button on the remote and say the name of the title you want to watch.</p>
+          <a class="button" href="signin.html">Get Started</a>
+        </div>
+      </section>
+
+      <section class="benefits light">
+        <div>
+          <img src="assets/watch-anywhere.png" width="300" height="300" alt="" loading="lazy" />
+          <h2>Watch anywhere</h2>
+          <p>Enjoy from the web or with the app on your phone, tablet or smart TV.</p>
         </div>
         <div>
-          <a href="#"><img src="assets/card50.2.jpg" alt="Discovery+" /></a>
+          <img src="assets/download.jpg" width="300" height="300" alt="" loading="lazy" />
+          <h2>Download and go</h2>
+          <p>Download titles in the app to your phone or tablet and watch offline.</p>
         </div>
         <div>
-          <a href="#"><img src="assets/card50.3.jpg" alt="Eros Now" /></a>
+          <img src="assets/data-saver.png" width="300" height="300" alt="" loading="lazy" />
+          <h2>Data saver</h2>
+          <p>Control data usage while downloading and watching on phones and tablets.</p>
         </div>
+      </section>
+
+      <section class="languages">
+        <h2>Watch in your language</h2>
+        <ul>
+          <li><img src="assets/languages/hindi.webp" width="200" height="200" alt="Hindi" loading="lazy" /></li>
+          <li><img src="assets/languages/english.webp" width="200" height="200" alt="English" loading="lazy" /></li>
+          <li><img src="assets/languages/telugu.webp" width="200" height="200" alt="Telugu" loading="lazy" /></li>
+          <li><img src="assets/languages/tamil.webp" width="200" height="200" alt="Tamil" loading="lazy" /></li>
+          <li><img src="assets/languages/malayalam.webp" width="200" height="200" alt="Malayalam" loading="lazy" /></li>
+          <li><img src="assets/languages/kannada.webp" width="200" height="200" alt="Kannada" loading="lazy" /></li>
+          <li><img src="assets/languages/marathi.webp" width="200" height="200" alt="Marathi" loading="lazy" /></li>
+          <li><img src="assets/languages/punjabi.webp" width="200" height="200" alt="Punjabi" loading="lazy" /></li>
+          <li><img src="assets/languages/bengali.webp" width="200" height="200" alt="Bengali" loading="lazy" /></li>
+          <li><img src="assets/languages/gujarati.webp" width="200" height="200" alt="Gujarati" loading="lazy" /></li>
+        </ul>
+      </section>
+
+      <section class="promo ">
+        <img src="assets/family.jpg" width="1440" height="675" alt="" loading="lazy" />
         <div>
-          <a href="#"><img src="assets/card50.4.jpg" alt="hoichoi" /></a>
+          <h2>Family friendly</h2>
+          <p>With easy to use parental controls and a dedicated kids page, children can enjoy popular shows like Peppa Pig, Powerpuff Girls and Chhota Bheem.</p>
+          <a class="button" href="signin.html">Get Started</a>
         </div>
-        <div>
-          <a href="#"><img src="assets/card50.5.jpg" alt="TV DocuBay" /></a>
-        </div>
-        <div>
-          <a href="#"><img src="assets/card50.6.jpg" alt="ShortsTV" /></a>
-        </div>
-        <div>
-          <a href="#"><img src="assets/card50.7.jpg" alt="MUBI" /></a>
-        </div>
-        <div>
-          <a href="#"><img src="assets/card50.8.jpg" alt="Manorama Max" /></a>
-        </div>
-      </div>
-    </section>
-    <!--
-      <section class="card2">
-      <div>
-        <h1>Great Entertainment</h1>
-        <p>
-          With your Prime membership, you have access to <br />exclusive Amazon
-          Originals, blockbuster Bollywood<br />
-          movies, regional movies and more.
-        </p>
-        <a href="#">Get Started</a>
-      </div>
-    </section>
-    -->
-    <section class="card3">
-      <div>
-        <h1>One membership, many <br />benefits</h1>
-        <p>
-          Your Prime membership now also includes ad-free <br />music along with
-          unlimited free, fast delivery on eligible <br />items, exclusive
-          access to deals & more.
-        </p>
-        <a href="#">Get Started</a>
-      </div>
-    </section>
-    <section class="card4">
-      <div>
-        <h1>Even better with Fire TV <br />Stick</h1>
-        <p>
-          The biggest movies and TV shows are always better on <br />a big
-          screen. Simply plug in your Amazon Fire TV Stick <br />and stream on
-          any HDTV. Press the voice button on the <br />remote and say the name
-          of the title you want to <br />watch to find it in seconds.
-        </p>
-        <a href="#">Get Started</a>
-      </div>
-    </section>
-    <section class="rows">
-      <div id="div1">
-        <img src="assets/div1.png" alt="Div1" />
-        <h2>Watch anywhere</h2>
-        <p>
-          Enjoy from the web or with the Prime <br />Video app on your phone,
-          tablet, or <br />select Smart TVs — on up to 3 devices <br />at once.
-        </p>
-      </div>
-      <div id="div2">
-        <img src="assets/div2.jpg" alt="Div2" />
-        <h2>Download and go</h2>
-        <p>
-          Watch offline on the Prime Video app <br />when you download titles to
-          your<br />
-          iPhone, iPad, Tablet, or Android device.
-        </p>
-      </div>
-      <div id="div3">
-        <img src="assets/div3.png" alt="Div3" />
-        <h2>Data saver</h2>
-        <p>
-          Control data usage while downloading <br />and watching videos on
-          select phones <br />or tablets.
-        </p>
-      </div>
-    </section>
-    <section class="card5">
-      <div>
-        <h1>Family Friendly</h1>
-        <p>
-          With easy to use Parental Controls and a dedicated kids <br />page,
-          enjoy secure, ad-free kids entertainment. Kids can <br />enjoy popular
-          TV shows like Peppa Pig, Powerpuff Girls, <br />and Chhota Bheem.
-        </p>
-        <a href="#">Get Started</a>
-      </div>
-    </section>
-    <section class="footer">
-      <div>
-        <img src="assets/prime video logo(blue).png" alt="Prime Video" />
-      </div>
-      <div id="foottext">
-        <a href="#">Terms and Privacy Notice &nbsp;</a>
-        <a href="#">Send us feedback &nbsp;</a>
-        <a href="#">Help &nbsp;</a>
-        <p>© 1996-2021, Amazon.com, Inc. or its affiliates</p>
-      </div>
-    </section>
-    <script src="home.js"></script>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      <p>
+        This is an unofficial project made to practise HTML, CSS and JavaScript.
+        Prime Video, Amazon and all film and series names, pictures and logos
+        belong to their owners.
+      </p>
+      <p>
+        <a href="https://github.com/Mukesh-Sharma400/Prime-Video-Clone"
+          >View the code on GitHub</a
+        >
+        <a href="https://www.primevideo.com">Go to the real Prime Video</a>
+      </p>
+    </footer>
   </body>
 </html>
