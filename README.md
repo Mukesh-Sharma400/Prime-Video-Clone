@@ -2,24 +2,44 @@
 
 ![Prime Video Clone](./thumbnail.png)
 
-## Description
+An unofficial copy of the Prime Video design, made to practise HTML, CSS and JavaScript. It is not connected to Amazon or Prime Video, has no accounts and never asks for an email or password.
 
-Discover a captivating streaming experience with our Prime Video clone website. Crafted with HTML, CSS, and Javascript, it offers a vast library of movies and TV shows for your enjoyment. Immerse yourself in high-quality content, user-friendly navigation, and personalized recommendations, all within a sleek and intuitive interface. Start binge-watching today!
+**Live demo:** https://mukesh-sharma400.github.io/Prime-Video-Clone/
 
-## Technologies Used
+## Features
 
-- HTML (Hypertext Markup Language): The standard markup language for creating web pages and web applications.
-- CSS (Cascading Style Sheets): A styling language used to control the presentation and design of web pages.
-- JavaScript: A versatile and widely-used programming language for web development.
+- Landing page and browse page that work on phones, tablets and computers
+- 165 films and series in rows, with details for each title
+- Search by title, genre, type or year, and filters for Movies and TV Shows
+- Watchlist, saved in your own browser
+- Slideshow you can swipe or control with buttons
+- Works with a keyboard, and respects the reduced motion setting
 
 ## Getting Started
 
-To run the Prime Video Clone locally, follow these steps:
+There is nothing to install or build.
 
-1. Clone the repository to your local machine:
+1. Clone the repository:
 
    ```bash
    git clone https://github.com/Mukesh-Sharma400/Prime-Video-Clone.git
    ```
 
-2. Start the Live Server from the VS Code Extensions.
+2. Open the folder in VS Code and start the Live Server extension.
+
+## Files
+
+| File                              | What it does                                       |
+| --------------------------------- | -------------------------------------------------- |
+| `index.html`, `landing.css`       | Landing page                                       |
+| `signin.html`                     | Explains that this is a demo; there is no form     |
+| `moviezone.html`, `moviezone.css` | Browse page                                        |
+| `moviezone.js`                    | Rows, search, filters, details and Watchlist       |
+| `movies.js`                       | The list of titles: edit this to add or change one |
+| `style.css`                       | Styles shared by every page                        |
+
+To add a title, put its picture (about 560px wide) in `assets/posters`, named after its `id`, and add a line to `movies.js`.
+
+## Credits
+
+Prime Video, Amazon and all film and series names, pictures and logos belong to their owners.
