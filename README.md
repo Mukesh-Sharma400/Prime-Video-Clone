@@ -4,7 +4,7 @@
 
 An unofficial copy of the Prime Video design, made to practise HTML, CSS and JavaScript. It is not connected to Amazon or Prime Video, has no accounts and never asks for an email or password.
 
-**Live demo:** https://mukesh-sharma400.github.io/Prime-Video-Clone/
+**Live demo:** https://prime-video-clone-lime.vercel.app
 
 ## Features
 
